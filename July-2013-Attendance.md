@@ -1,8 +1,8 @@
 The attendees and the activities for the July 2013 Coding Events:
 
-Name             | July 13, 2013 | July 27, 2013 
+Name (Meetup)            | July 13, 2013 | July 27, 2013 
 --- |--- | --- 
-Name | Activity  | Activity
+Andrea Keeble | Activity  | Activity
 Name | Activity  | Activity
 Name | Activity  | Activity
 Name | Activity  | Activity
