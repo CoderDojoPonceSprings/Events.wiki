@@ -5,7 +5,7 @@ Mark's Notes:
 - Ability for non-attendees to log learning 
 - Must be password protected 
 
-Cameron's Notes:
+Cameron's Notes: (kids forum)
 - A chat (IM) where more experienced kids can connect with beginners to help learn/teach
 - Has references and resource list of various learning tools and websites
 - Can be a means of connecting to kids who can’t make the meetups
