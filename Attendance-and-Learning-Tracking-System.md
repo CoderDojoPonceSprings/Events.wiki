@@ -6,7 +6,7 @@ Mark's Notes:
 - Must be password protected 
 
 Cameron's Notes:
-- A chat (IM) where more experienced kids can connect with beginners to help learn
+- A chat (IM) where more experienced kids can connect with beginners to help learn/teach
 - Has references and resource list of various learning tools and websites
 - Can be a means of connecting to kids who can’t make the meetups
 - Could even expand to school groups to get more kids involved 
