@@ -1,3 +1,13 @@
+Four main areas: 
+1. Learn
+
+2. Teach
+
+3. Track
+
+4. Reward 
+
+
 Mark's Notes: 
 - Attendance on Meetup (including show/ no-show after event) https://github.com/brocaar/meetup-rsvpexport 
 - List of Students (associated with Meetup) 
