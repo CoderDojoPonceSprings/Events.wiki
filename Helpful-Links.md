@@ -1,7 +1,6 @@
 
 
 
-
 ## Basic Tutorials
 
 ### HTML
@@ -14,7 +13,12 @@
 
 ## Miscellaneous
 
+### Color Resources
+
 [Color Code Picker](http://www.computerhope.com/tips/tip143.htm)
 
 [Color Code Picker from Image](http://imagecolorpicker.com/)
 
+### Font Resources
+
+[Google Fonts](http://www.google.com/fonts)
