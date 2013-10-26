@@ -1,4 +1,4 @@
-## Getting Started
+### Getting Started
 
 Make sure Node.js is installed by opening your Terminal and typing in `node`. 
 
