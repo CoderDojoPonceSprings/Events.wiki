@@ -12,3 +12,12 @@ Here is a multi-player (work in progress) version:
 http://jogoshugh.github.io/CoderDojoPonceSprings.TicTacToe/vNext/index.html
 
 Code: https://github.com/JogoShugh/CoderDojoPonceSprings.TicTacToe/tree/master/vNext
+
+Here's a simple chat client with PubNub:
+
+http://plnkr.co/edit/nAuvvi?p=info
+
+
+Here's a more sophisticated HTML-based chat tool with AngularJS and PubNub:
+
+http://plnkr.co/edit/NV7ZboYn08BjrIOzqTrG?p=info
