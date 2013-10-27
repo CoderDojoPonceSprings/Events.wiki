@@ -1,8 +1,9 @@
 ### HTML Basics
 
 Open a text editor. Notepad (Windows) or Textedit (Mac) will do. 
-<enter>
-<enter>
+
+<br/>
+
 
 In the first line of the document we have to open the HTML document by putting the first line as `<html>`. This tells the browser that the HTML code will be after this line in the document.
 
