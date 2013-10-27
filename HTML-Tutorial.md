@@ -12,3 +12,7 @@ So far your document should look like this:
 <html>
 <head>
 ```
+
+Now we’ll close the head because we don’t need to do anything with it right now. To close a section of HTML, you use a closing tag. For our head section the closing tag looks like this: `</head>`. Note that the only difference is the slash before `head` and after `<`.
+
+Next we’ll open our body section.
