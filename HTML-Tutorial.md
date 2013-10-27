@@ -8,5 +8,4 @@ Next, we open the Head of the HTML document. The code for this looks like this: 
 
 So far your document should look like this:
 
-`<html>`
-`<head>`
+`<html>                                                                                                                       <head>`
