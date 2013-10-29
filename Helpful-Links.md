@@ -1,5 +1,4 @@
 
-
 ### Basic Tutorials
 
 #### HTML
@@ -10,7 +9,9 @@
 
 [W3Schools CSS Tutorial](http://www.w3schools.com/css/default.asp)
 
+#### Javascript
 
+[W3Schools Javascript Tutorial](http://www.w3schools.com/js/default.asp)
 
 ### Miscellaneous
 
