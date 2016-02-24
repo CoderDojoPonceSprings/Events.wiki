@@ -9,29 +9,6 @@ They all run Ubuntu, and have standard packages for Chrome, Firefox, and multipl
 
 # Laptops
 
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Location</th>
-  </tr>
-  <tr>
-   <td>Python</td>
-   <td>Alpharetta</td>
-  </tr>
-  <tr>
-   <td>Dart</td>
-   <td>Alpharetta</td>
-  </tr>
-  <tr>
-   <td>PHP</td>
-   <td>Alpharetta</td>
-  </tr>
-  <tr>
-   <td>Ruby</td>
-   <td>Alpharetta</td>
-  </tr>
-  <tr>
-   <td>Elixir</td>
-   <td>Alpharetta</td>
-  </tr>
-</table>
+See the Student Laptops tab in this spreadsheet:
+
+https://docs.google.com/spreadsheets/d/1cT-NJhJO0VNxnsiP7DKvT8VknDJlHs_forAwQmvVCIg/edit#gid=0
